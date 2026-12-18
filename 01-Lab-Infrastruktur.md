@@ -151,7 +151,85 @@ show interfaces
 
 
 ## Teil 1f: MGMT-Adresse und SSH auf den Routern einrichten
+Starte RTR-ISP und melde dich mit vyos und dem vorläufigen Passwort an.
+Gib diese Befehle ein, jeden einzeln mit Enter:
+configure
+set interfaces ethernet eth3 address 10.99.0.11/24
+set service ssh
+commit
+save
+exit
+Starte RTR-A, melde dich an und gib ein:
+configure
+set interfaces ethernet eth2 address 10.99.0.12/24
+set service ssh
+commit
+save
+exit
+Starte RTR-B, melde dich an und gib ein:
+configure
+set interfaces ethernet eth2 address 10.99.0.13/24
+set service ssh
+commit
+save
+exit
 
+Teil 1f-b: Per SSH vom Laptop (zuerst RTR-ISP)
+
+Öffne auf dem Laptop das Windows-Terminal (Rechtsklick auf Start → Terminal).
+Verbinde dich mit RTR-ISP:
+ssh vyos@10.99.0.11
+Bei Are you sure you want to continue connecting gibst du yes ein. Dann kommt das vorläufige Passwort.
+Erstelle im Passwortmanager ein starkes Passwort für RTR-ISP. Verwende kein einfaches Anführungszeichen ' darin.
+Gib diese Befehle einzeln ein. <NEUES_PASSWORT> ersetzt du durch das Passwort aus dem Passwortmanager, die Anführungszeichen bleiben stehen:
+configure
+set system host-name RTR-ISP
+set interfaces ethernet eth3 description MGMT
+set service ssh listen-address 10.99.0.11
+set system login user vyos authentication plaintext-password '<NEUES_PASSWORT>'
+commit
+save
+exit
+exit
+
+Teil 1f-c: Dasselbe für RTR-A und RTR-B
+
+Erstelle für RTR-A ein eigenes Passwort im Passwortmanager. ssh vyos@10.99.0.12, dann:
+configure
+set system host-name RTR-A
+set interfaces ethernet eth2 description MGMT
+set service ssh listen-address 10.99.0.12
+set system login user vyos authentication plaintext-password '<NEUES_PASSWORT>'
+commit
+save
+exit
+exit
+Erstelle für RTR-B ein eigenes Passwort. ssh vyos@10.99.0.13, dann:
+configure
+set system host-name RTR-B
+set interfaces ethernet eth2 description MGMT
+set service ssh listen-address 10.99.0.13
+set system login user vyos authentication plaintext-password '<NEUES_PASSWORT>'
+commit
+save
+exit
+exit
+
+So prüfst du:
+
+Teste im Windows-Terminal die Erreichbarkeit:
+ping 10.99.0.11
+ping 10.99.0.12
+ping 10.99.0.13
+
+Alle drei antworten.
+
+Melde dich bei jedem Router neu an, zum Beispiel ssh vyos@10.99.0.11. Das neue Passwort funktioniert und die Eingabezeile zeigt den Namen, zum Beispiel vyos@RTR-ISP:~$.
+
+Interfaces anzeigen:
+show interfaces
+
+Beim MGMT-Interface stehen die richtige Adresse, die Beschreibung MGMT und der Status u/u.
 
 
 
