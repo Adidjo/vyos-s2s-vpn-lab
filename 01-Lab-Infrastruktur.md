@@ -130,7 +130,7 @@ Close → Finish.
 
 <img width="310" height="157" alt="image" src="https://github.com/user-attachments/assets/0d28eff0-1049-481f-b41f-8b0bafc3331c" />
 
-
+Nun Installiere VyOS genau wie in Teil 1d: Live-System starten, install image, Fragen gleich beantworten, poweroff, Haken bei Connect at power on entfernen und neu starten.
 
 
 
