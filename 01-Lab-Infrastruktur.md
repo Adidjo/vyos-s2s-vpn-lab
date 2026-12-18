@@ -65,9 +65,6 @@ Markiere Sound Card und klicke auf Remove. Mach dasselbe mit Printer und USB Con
 
 Klicke auf Close und dann auf Finish.
 
-Markiere Network Adapter und klicke auf Advanced…. Notiere die MAC Address. Mach das für alle vier Adapter. In Teil 1d prüfen wir damit, ob eth0 bis eth3 richtig zugeordnet sind.
-
-
 
 
 
