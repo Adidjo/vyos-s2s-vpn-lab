@@ -6,7 +6,7 @@
 1e RTR-A und RTR-B erstellen und installieren
 1f MGMT-Adresse und SSH auf den Routern einrichten
 1g CLIENT-A und CLIENT-B installieren
-1h Abschlussprüfung und Snapshot
+
 
 ## Teil 1a – ISOs herunterladen und Ordner anlegen
 Öffne im Browser https://vyos.net/get/stream/.
