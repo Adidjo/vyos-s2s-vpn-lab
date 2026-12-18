@@ -112,10 +112,36 @@ Du siehst eth0, eth1, eth2 und eth3 mit je einer MAC-Adresse. Notiere sie.
 <img width="734" height="178" alt="image" src="https://github.com/user-attachments/assets/9ce53e94-b1ee-472e-888a-4cd23a8d1e4b" />
 
 
-Geh in VMware auf VM → Settings…. Markiere nacheinander jeden Netzwerkadapter und klicke auf Advanced…. Jetzt steht dort eine MAC-Adresse. Vergleiche sie mit deinen Notizen:
-Adapter	Netz	muss sein
-Network Adapter	NAT	eth0
-Network Adapter 2	WAN-A	eth1
-Network Adapter 3	WAN-B	eth2
-Network Adapter 4	MGMT	eth3
+## Teil 1e – RTR-A und RTR-B erstellen und installieren
+Klicke auf File → New Virtual Machine… → Typical (recommended) → Next.
+I will install the operating system later → Next.
+Linux → Debian 12.x 64-bit → Next.
+Virtual machine name: RTR-A. Location: dein Ordner S2S plus \RTR-A → Next.
+Maximum disk size: 10 GB, Store virtual disk as a single file → Next.
+Customize Hardware…:
+Memory: 1024 MB
+Processors: 1
+New CD/DVD: Use ISO image file → vyos-2026.11-generic-amd64.iso, Haken bei Connect at power on gesetzt
+Network Adapter: Custom → WAN-A
+Add… → Network Adapter → Finish → Network Adapter 2: Custom → LAN-A
+Add… → Network Adapter → Finish → Network Adapter 3: Custom → MGMT
+Entferne Sound Card, Printer und USB Controller mit Remove.
+Close → Finish.
+
+<img width="310" height="157" alt="image" src="https://github.com/user-attachments/assets/0d28eff0-1049-481f-b41f-8b0bafc3331c" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
