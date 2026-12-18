@@ -66,10 +66,53 @@ Markiere Sound Card und klicke auf Remove. Mach dasselbe mit Printer und USB Con
 Klicke auf Close und dann auf Finish.
 
 
+## Teil 1d: Live-System starten
+
+Markiere RTR-ISP und klicke auf Power on this virtual machine.
+Klicke in das Konsolenfenster, damit die Tastatur in der VM ist. Mit Ctrl + Alt kommst du wieder heraus.
+Im Boot-Menü wartest du einfach, bis der erste Eintrag startet.
+Bei vyos login: gibst du vyos ein, bei Password: ebenfalls vyos.
+
+install image
+Beantworte die Fragen so:
+Frage	Deine Eingabe
+Would you like to continue?	y
+What would you like to name this image?	Enter
+Please enter a password for the "vyos" user	vorläufiges Passwort
+Please confirm password	vorläufiges Passwort
+What console should be used by default?	K
+Which one should be used for installation? (/dev/sda)	Enter
+Installation will delete all data on the drive. Continue?	y
+Would you like to use all the free space on the drive?	y
+Which file would you like as boot config?	Enter
+Warte, bis The image installed successfully erscheint.
+
+Schalte die VM aus:
+poweroff
+
+Bestätige mit y.
 
 
+Klicke auf Edit virtual machine settings → CD/DVD. Entferne den Haken bei Connect at power on und klicke auf OK.
+Starte RTR-ISP mit Power on this virtual machine.
+Melde dich mit vyos und deinem vorläufigen Passwort an.
 
+So prüfst du:
 
+Version anzeigen:
+show version
 
+Bei Version steht 2026.11.
 
+Interfaces anzeigen:
+show interfaces
+
+Du siehst eth0, eth1, eth2 und eth3 mit je einer MAC-Adresse. Notiere sie.
+
+Geh in VMware auf VM → Settings…. Markiere nacheinander jeden Netzwerkadapter und klicke auf Advanced…. Jetzt steht dort eine MAC-Adresse. Vergleiche sie mit deinen Notizen:
+Adapter	Netz	muss sein
+Network Adapter	NAT	eth0
+Network Adapter 2	WAN-A	eth1
+Network Adapter 3	WAN-B	eth2
+Network Adapter 4	MGMT	eth3
 
