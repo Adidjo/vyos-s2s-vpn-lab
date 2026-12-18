@@ -132,14 +132,25 @@ Close → Finish.
 
 Nun Installiere VyOS genau wie in Teil 1d: Live-System starten, install image, Fragen gleich beantworten, poweroff, Haken bei Connect at power on entfernen und neu starten.
 
+Interfaces anzeigen:
+show interfaces
+
+<img width="743" height="179" alt="image" src="https://github.com/user-attachments/assets/58c2a8c5-d9bf-4063-bba7-8309a81100ac" />
+
+Nun RTR-B erstellen und installieren
+Nun Installiere VyOS genau wie in Teil 1d: Live-System starten, install image, Fragen gleich beantworten, poweroff, Haken bei Connect at power on entfernen und neu starten.
+
+<img width="311" height="168" alt="image" src="https://github.com/user-attachments/assets/b31f900a-ce16-4797-a4a0-dbdea1d024aa" />
+
+
+Interfaces anzeigen:
+show interfaces
+
+<img width="736" height="179" alt="image" src="https://github.com/user-attachments/assets/74c12453-5791-48b0-a42a-9e2b1ca8e43e" />
 
 
 
-
-
-
-
-
+## Teil 1f: MGMT-Adresse und SSH auf den Routern einrichten
 
 
 
