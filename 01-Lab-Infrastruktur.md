@@ -109,6 +109,9 @@ show interfaces
 
 Du siehst eth0, eth1, eth2 und eth3 mit je einer MAC-Adresse. Notiere sie.
 
+<img width="734" height="178" alt="image" src="https://github.com/user-attachments/assets/9ce53e94-b1ee-472e-888a-4cd23a8d1e4b" />
+
+
 Geh in VMware auf VM → Settings…. Markiere nacheinander jeden Netzwerkadapter und klicke auf Advanced…. Jetzt steht dort eine MAC-Adresse. Vergleiche sie mit deinen Notizen:
 Adapter	Netz	muss sein
 Network Adapter	NAT	eth0
