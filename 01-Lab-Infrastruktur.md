@@ -174,7 +174,7 @@ commit
 save
 exit
 
-Teil 1f-b: Per SSH vom Laptop (zuerst RTR-ISP)
+Per SSH vom Laptop (zuerst RTR-ISP)
 
 Öffne auf dem Laptop das Windows-Terminal (Rechtsklick auf Start → Terminal).
 Verbinde dich mit RTR-ISP:
@@ -192,7 +192,7 @@ save
 exit
 exit
 
-Teil 1f-c: Dasselbe für RTR-A und RTR-B
+Dasselbe für RTR-A und RTR-B
 
 Erstelle für RTR-A ein eigenes Passwort im Passwortmanager. ssh vyos@10.99.0.12, dann:
 configure
