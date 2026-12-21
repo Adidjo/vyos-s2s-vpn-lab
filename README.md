@@ -12,6 +12,10 @@ VyOS ist ein kostenloses Router-Betriebssystem auf Basis von Debian Linux. Es ü
 
 ## Architektur
 
+<img width="2360" height="1640" alt="Architektur-S2S-VPN (2)" src="https://github.com/user-attachments/assets/c55eb8cc-3265-4d36-9891-c49b002f2cff" />
+
+
+
 ## VMs
 
 | Hostname | Rolle |
