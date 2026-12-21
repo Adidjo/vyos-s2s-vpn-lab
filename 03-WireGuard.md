@@ -1,3 +1,5 @@
+## Ziel: CLIENT-A und CLIENT-B erreichen sich über einen verschlüsselten WireGuard-Tunnel zwischen RTR-A und RTR-B.
+
 ## Schritte
 
 | Teil | Inhalt |
