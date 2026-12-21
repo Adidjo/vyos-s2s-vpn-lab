@@ -1,3 +1,5 @@
+## Ziel: Beide Standorte kommen ins Internet, können sich gegenseitig aber noch nicht erreichen.
+
 ## Schritte
 
 | Teil | Inhalt |
