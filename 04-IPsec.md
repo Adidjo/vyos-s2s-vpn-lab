@@ -1,3 +1,5 @@
+## Ziel: CLIENT-A und CLIENT-B erreichen sich über einen IPsec-Tunnel statt über WireGuard.
+
 ## Schritte
 
 | Teil | Inhalt |
